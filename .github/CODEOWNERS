@@ -1,0 +1,7 @@
+# CODEOWNERS — managed by engram-infra/main/github/codeowners.tf.
+# DO NOT EDIT IN-REPO; changes will be overwritten on next tf apply.
+#
+# Informational — `require_code_owner_review` is false on the
+# `protect-main` ruleset, so this is not currently a merge gate.
+# Useful as documentation of ownership and for PR UI hints.
+* @Rasbandit
