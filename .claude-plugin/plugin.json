@@ -1,0 +1,21 @@
+{
+  "name": "engram-ai-memory",
+  "displayName": "Engram AI Memory",
+  "description": "AI memory made of plain markdown notes you can read and edit in Obsidian or the web app.",
+  "author": {
+    "name": "Rasbandit Software Solutions LLC",
+    "email": "support@engram.page",
+    "url": "https://engram.page"
+  },
+  "homepage": "https://engram.page",
+  "repository": "https://github.com/engram-app/skills",
+  "privacyPolicyUrl": "https://engram.page/privacy",
+  "keywords": [
+    "obsidian",
+    "obsidian vault",
+    "notes",
+    "memory",
+    "markdown",
+    "knowledge base"
+  ]
+}
